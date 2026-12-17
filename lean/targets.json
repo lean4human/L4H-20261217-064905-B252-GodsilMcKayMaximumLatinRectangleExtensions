@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-064905-B252-GodsilMcKayMaximumLatinRectangleExtensions",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "86b4688a404da95fdfa791dd98309fb522e042827da2af5716d09f37a82d45e5",
+      "source": {
+        "revision": "d867fa49d3f96316a4cec6ac654e42306f6f2c42",
+        "path": "README.md",
+        "sha256": "8d56be8a38594183eb823fa4b66caf1300eab834397b687db153eb4a05a008fe",
+        "authors": [
+          "C. D. Godsil",
+          "B. D. McKay"
+        ],
+        "locator": "Printed page 43, PDF page 25, Conjecture D.",
+        "prior_credit": "Godsil and McKay proposed the conjecture in 1990. McKay and Wanless refuted it in 1998. In their Section 4 the block graph gives eighty one-row extensions for two rows and six columns, while a competing rectangle gives eighty-two. They also give a counterexample with three rows and nine columns. Their Theorem 10 proves the conjectured graph classification when there are at least two rows and at least five blocks, and Theorem 4 classifies the two-row maximizers at every width of at least two."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every pair of positive integers $t,n$, let $R$ be any $t\\times(tn)$ Latin rectangle and let $E(R)$ count the ways to append one labelled row. Conjecture D asserts that $R$ maximizes $E$ among all labelled Latin rectangles of these dimensions if and only if its column–symbol incidence graph $G(R)$ is the disjoint union of $n$ copies of $K_{t,t}$, up to graph isomorphism. Thus the condition concerns the graph of each maximizer. A rectangle with the prescribed graph can be constructed by placing a cyclic Latin square of order $t$ in each of the $n$ column blocks, using a separate set of $t$ symbols in each block.",
+          "title": "Godsil–McKay Conjecture D on Latin rectangles with the most one-row extensions",
+          "value": "A formal statement fixes the equality cases in the proposed maximization of one-row extensions. It lets a verified counterexample address the original conjecture directly."
+        },
+        "zh": {
+          "statement": "任取正整数 $t,n$。令 $R$ 为任意一个 $t\\times(tn)$ 拉丁矩形，并用 $E(R)$ 表示在末尾追加一个有标号的行的方式数。猜想 D 断言，在所有同样大小的有标号拉丁矩形中，$R$ 的 $E(R)$ 取得最大值，当且仅当它的列与符号关联图 $G(R)$ 同构于 $n$ 个 $K_{t,t}$ 的不交并。这个条件刻画每个最大者的图。要构造具有指定图形的拉丁矩形，可以在每个列块中放置一个 $t$ 阶循环拉丁方，并给各个列块分配互不相交的 $t$ 元符号集。",
+          "title": "Godsil 与 McKay 关于单行扩展数最大的拉丁矩形的猜想 D",
+          "value": "形式化可以精确写出单行扩展数达到最大值的条件，并让可验证的反例直接回答原猜想。"
+        }
+      }
+    }
+  }
 }
